@@ -1,5 +1,5 @@
 # ARG necessaire pour la version des app FROM
-ARG NODE_BASE_IMAGE_VERSION="26-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5"
+ARG NODE_BASE_IMAGE_VERSION="26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389"
 
 ##################################
 # DOWNLOAD BUSYBOX TO USE ITS EXECUTABLE
@@ -31,7 +31,7 @@ RUN npm ci --omit=dev
 ##################################
 # DRAGONIFY
 ##################################
-FROM gcr.io/distroless/nodejs24-debian13:latest@sha256:4cf908f3cc39dfde9073ea51f83c2d1abb977f24ab72677c1dbc20145ffcff2a AS worker
+FROM gcr.io/distroless/nodejs24-debian13:latest@sha256:769fd2d2dcc43d837324aaf8bc591a378537b209eeb490967d6ded58ad2286c9 AS worker
 ARG CONTAINER_BUILD_VERSION
 ENV CONTAINER_BUILD_VERSION=${CONTAINER_BUILD_VERSION}
 COPY --from=busybox /bin/busybox /bin/busybox
