@@ -31,7 +31,7 @@ RUN npm ci --omit=dev
 ##################################
 # DRAGONIFY
 ##################################
-FROM gcr.io/distroless/nodejs24-debian13:latest@sha256:769fd2d2dcc43d837324aaf8bc591a378537b209eeb490967d6ded58ad2286c9 AS worker
+FROM gcr.io/distroless/nodejs24-debian13:latest@sha256:4455cf693a5ce40b59ae6c8b8a02ee9d1efa5a5ad2881691ca3f5cc355e88493 AS worker
 ARG CONTAINER_BUILD_VERSION
 ENV CONTAINER_BUILD_VERSION=${CONTAINER_BUILD_VERSION}
 COPY --from=busybox /bin/busybox /bin/busybox
