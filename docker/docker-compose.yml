@@ -1,7 +1,7 @@
 services:
   dragonify:
     container_name: dragonify
-    image: ghcr.io/casse-boubou/dragonify:v1.3.2@sha256:0520d6bd7e9c6d03c4ddf8df645d01e982072d18f2b21170fe708158d87ad494
+    image: ghcr.io/casse-boubou/dragonify:v1.3.3@sha256:b0f265cf97b7ef49e10a2c6fd4c52a7f54b912fc2d15eb3a081ef4b4e4e917ca
     restart: unless-stopped
     security_opt:
       - no-new-privileges=true
