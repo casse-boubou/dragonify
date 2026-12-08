@@ -44,7 +44,7 @@ jobs:
           persist-credentials: false
       # check compose.yml integrity
       - name: Check dockerfile
-        uses: casse-boubou/gitaction-test@9c513483c678e497c5f9e982a34c95f8ffd913d6 # main
+        uses: casse-boubou/gitaction-test@dc19898804ebb99a0cbd37ec5a82f3ccf8d7274c # main
         with:
           dockerfile: 'docker/Dockerfile'
 
